@@ -1,0 +1,11 @@
+data/
+.env*
+node_modules/
+*.sqlite*
+*.db*
+*.log
+*.csv
+*.pem
+*.key
+*backup*.json
+.DS_Store

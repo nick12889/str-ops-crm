@@ -1,0 +1,13 @@
+{
+  "name": "str-ops-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A single-user, local-first sales desk with a portable SQLite database and optional AI drafts.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}
