@@ -4,13 +4,13 @@
 
 **Find the deal you forgot to follow up on.** A local-first CRM for people who sell, deliver the work and still have to remember who to call on Friday.
 
-**[Download the interactive demo](https://github.com/nick12889/str-ops-crm/raw/refs/heads/main/docs/index.html)** · [Quick start](#quick-start) · [Connect a model](#connect-a-model) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+**[Try the live demo](https://nick12889.github.io/str-ops-crm/)** · **[Download the interactive demo](https://github.com/nick12889/str-ops-crm/raw/refs/heads/main/docs/index.html)** · [Quick start](#quick-start) · [Connect a model](#connect-a-model) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
 ![Fourteen-second walkthrough of finding an overdue deal, updating its stage, reviewing a draft and exporting a backup](docs/walkthrough.gif)
 
 ## The 60-second follow-up challenge
 
-1. Download the project as a ZIP and open **docs/index.html** in a browser. No sign-in or installation.
+1. Open the [live demo](https://nick12889.github.io/str-ops-crm/) or download the ZIP and open **docs/index.html** in a browser. No sign-in or installation.
 2. Open **Follow-ups**. Find the overdue opportunity at Harbour Goods.
 3. Move it to **Demo** and give it a next action for tomorrow. Watch the due count drop.
 4. Open **AI drafts**, choose Harbour Goods and see exactly which fields a model would receive.
